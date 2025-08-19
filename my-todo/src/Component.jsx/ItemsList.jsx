@@ -16,7 +16,7 @@ const ItemsList = ({  task }) => {
           {task.text}
         </div>
         <div>
-          <button type="button"
+          <button  type="button"
             className='border px-3 py-3 bg-blue-950 text-white m-2 rounded font-semibold '
             onClick={() => dispatch(ToggleTask(task.id))}>
             {task.completed ? "Undo" : "Complete"}
