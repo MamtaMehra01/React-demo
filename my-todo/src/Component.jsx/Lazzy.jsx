@@ -16,6 +16,7 @@ const Lazzy = () => {
             <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, enim.</h2>
             <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, enim.</h2>
             <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, enim.</h2>
+            <h3>Lorem ipsum dolor sit amet.</h3>
         </div>
     )
 }
